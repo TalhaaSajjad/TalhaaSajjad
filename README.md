@@ -121,7 +121,14 @@ ask_me    : object detection, CVAT annotation, model serving, desktop apps
       <img src="https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=flat-square&logo=whatsapp&logoColor=white"/>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <h3>🧥 <a href="https://talhaasajjad.github.io/rerun-thrift/">Rerun Thrift</a> — Cinematic Storefront</h3>
+      <p>A cinematic storefront for a curated vintage &amp; secondhand clothing brand — animated film-grain and drifting-dust atmosphere, a stroke-outline hero, a live weekly-drop countdown, and a one-of-one product rack with real graded photography and add-to-bag. Vanilla HTML/CSS/Canvas, zero dependencies, single file.</p>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Canvas-FF6F3C?style=flat-square&logoColor=white"/>
+    </td>
   </tr>
 </table>
 
