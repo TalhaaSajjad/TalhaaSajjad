@@ -133,7 +133,7 @@ ask_me    : object detection, CVAT annotation, model serving, desktop apps
   <tr>
     <td width="50%" valign="top">
       <h3>🧾 Finora Tech — Billing &amp; Ledger</h3>
-      <p>Offline billing &amp; receivables software for a retail/trading business, running entirely on the shop's own Windows PC. GST invoices, a complete customer ledger with running balances, credit-limit tracking with overdue and limit-breach alerts, and one-click invoice/receipt printing to printer or PDF. Desktop app over a local SQLite database.</p>
+      <p>Offline billing &amp; receivables software for a retail/trading business, running entirely on the shop's own Windows PC. GST invoices, a complete customer ledger with running balances, credit-limit tracking with overdue and limit-breach alerts, and one-click invoice/receipt printing to printer or PDF. Clients can also export any of their data — customers, invoices, payments or ledger, by date range — to Excel/CSV or a formatted PDF report for full portability and offline backup. Desktop app over a local SQLite database.</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white"/>
       <img src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white"/>
